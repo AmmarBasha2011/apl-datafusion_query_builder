@@ -1,0 +1,20 @@
+{
+  "name": "datafusion_query_builder",
+  "package": "datafusion-query-builder",
+  "version": "1.0.0",
+  "title": "مكتبة datafusion_query_builder — مكتبة datafusion_query_builder للغة APL للغة APL",
+  "description": "مكتبة datafusion_query_builder للغة APL. كلمات عربية للغة APL تلف حزمة datafusion_query_builder.",
+  "entry": "datafusion_query_builder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datafusion-query-builder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datafusion_query_builder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datafusion_query_builder"
+}
